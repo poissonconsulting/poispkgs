@@ -13,7 +13,6 @@ pkg_list <- list(
     "testthat",
     "usethis"
   ),
-  legacy = c("err", "rpdo"),
   poisutils = c(
     "poisspatial",
     "poisdata",

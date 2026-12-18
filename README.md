@@ -21,7 +21,6 @@ library(poispkgs)
 #> Attaching poispkgs
 #> conflicted: conflicted
 #> rprofile: devtools fledge lintr pkgdown remotes reprex rmarkdown roxygen2md styler testthat usethis
-#> legacy: err rpdo
 #> poisutils: poisspatial poisdata poisix poisplot poisutils poispalette
 #> bc: bcdata renmods wqbc wqindex fishbc fwapgr fwatlasbc
 #> canada: canwqdata ssdtools
