@@ -21,12 +21,11 @@ library(poispkgs)
 #> Attaching poispkgs
 #> conflicted: conflicted
 #> rprofile: devtools fledge lintr pkgdown remotes reprex rmarkdown roxygen2md styler testthat usethis
-#> legacy: err rpdo plyr reshape2
 #> poisutils: poisspatial poisdata poisix poisplot poisutils poispalette
 #> bc: bcdata renmods wqbc wqindex fishbc fwapgr fwatlasbc
 #> canada: canwqdata ssdtools
 #> parallel: doParallel foreach
-#> misc: data.table daff naniar readwriteaws snakecase sessioninfo units yesno
+#> misc: daff naniar readwriteaws snakecase sessioninfo units yesno
 #> spatial: mapview sf
 #> tidyverse_extras: blob cli crayon hms glue lubridate magrittr pillar readxl rlang dm tidyplus
 #> tidyverse_core: ggplot2 tibble tidyr readr purrr dplyr stringr forcats
