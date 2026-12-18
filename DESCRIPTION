@@ -101,7 +101,6 @@ Imports:
     renmods,
     reprex,
     rescale,
-    reshape2,
     rlang,
     rmarkdown,
     roxygen2md,
