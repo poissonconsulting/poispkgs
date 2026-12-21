@@ -28,9 +28,9 @@ library(poispkgs)
 #> parallel: doParallel foreach
 #> misc: data.table daff naniar readwriteaws snakecase sessioninfo units yesno
 #> spatial: mapview sf
-#> tidyverse_extras: blob cli crayon hms glue lubridate magrittr pillar readxl rlang dm tidyplus
+#> tidyverse_extras: blob cli hms glue lubridate magrittr pillar readxl rlang dm tidyplus
 #> tidyverse_core: ggplot2 tibble tidyr readr purrr dplyr stringr forcats
-#> plot: grid ggplot2 ggdag ggmap ggrepel ggspatial ggthemes ggh4x latex2exp scales viridis tinter
+#> plot: grid ggplot2 ggdag ggmap ggrepel ggspatial ggthemes ggh4x latex2exp scales viridis
 #> utils: chk dttr2 hmstimer
 #> databasing: flobr dbflobr RSQLite readwritesqlite
 #> analysis: universals extras ggdag term loo nlist newdata rescale mcmcr mcmcderive mcmcdata embr tmbr smbr2 smbr jmbr priorsense
