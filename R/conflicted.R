@@ -19,6 +19,7 @@ conflicts_fix <- function() {
     purrr::compact(),
     loo::compare(),
     dplyr::count(),
+    data.table::dcast(),
     dplyr::desc(),
     remotes::dev_package_deps(),
     dplyr::dim_desc(),

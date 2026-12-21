@@ -13,6 +13,7 @@ pkg_list <- list(
     "testthat",
     "usethis"
   ),
+  legacy = c("plyr", "reshape2"),
   poisutils = c(
     "poisspatial",
     "poisdata",
@@ -33,6 +34,7 @@ pkg_list <- list(
   canada = c("canwqdata", "ssdtools"),
   parallel = c("doFuture", "doParallel", "doRNG", "foreach", "future"),
   misc = c(
+    "data.table",
     "daff",
     "naniar",
     "readwriteaws",
