@@ -13,7 +13,7 @@ pkg_list <- list(
     "testthat",
     "usethis"
   ),
-  legacy = c("err", "rpdo", "plyr", "reshape2"),
+  legacy = c("plyr"),
   poisutils = c(
     "poisspatial",
     "poisdata",
@@ -47,7 +47,6 @@ pkg_list <- list(
   tidyverse_extras = c(
     "blob",
     "cli",
-    "crayon",
     "hms",
     "glue",
     "lubridate",
@@ -79,8 +78,7 @@ pkg_list <- list(
     "ggh4x",
     "latex2exp",
     "scales",
-    "viridis",
-    "tinter"
+    "viridis"
   ),
   utils = c("chk", "dttr2", "hmstimer"),
   databasing = c("flobr", "dbflobr", "RSQLite", "readwritesqlite"),

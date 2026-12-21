@@ -21,16 +21,16 @@ library(poispkgs)
 #> Attaching poispkgs
 #> conflicted: conflicted
 #> rprofile: devtools fledge lintr pkgdown remotes reprex rmarkdown roxygen2md styler testthat usethis
-#> legacy: err rpdo plyr reshape2
+#> legacy: plyr
 #> poisutils: poisspatial poisdata poisix poisplot poisutils poispalette
 #> bc: bcdata renmods wqbc wqindex fishbc fwapgr fwatlasbc
 #> canada: canwqdata ssdtools
 #> parallel: doParallel foreach
 #> misc: data.table daff naniar readwriteaws snakecase sessioninfo units yesno
 #> spatial: mapview sf
-#> tidyverse_extras: blob cli crayon hms glue lubridate magrittr pillar readxl rlang dm tidyplus
+#> tidyverse_extras: blob cli hms glue lubridate magrittr pillar readxl rlang dm tidyplus
 #> tidyverse_core: ggplot2 tibble tidyr readr purrr dplyr stringr forcats
-#> plot: grid ggplot2 ggdag ggmap ggrepel ggspatial ggthemes ggh4x latex2exp scales viridis tinter
+#> plot: grid ggplot2 ggdag ggmap ggrepel ggspatial ggthemes ggh4x latex2exp scales viridis
 #> utils: chk dttr2 hmstimer
 #> databasing: flobr dbflobr RSQLite readwritesqlite
 #> analysis: universals extras ggdag term loo nlist newdata rescale mcmcr mcmcderive mcmcdata embr tmbr smbr2 smbr jmbr priorsense

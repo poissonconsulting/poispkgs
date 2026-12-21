@@ -4,7 +4,6 @@ conflicts_fix <- function() {
     rlang::`:=`(),
     ggplot2::`%+%`(),
     purrr::accumulate(),
-    boot::aml(),
     dplyr::arrange(),
     extras::as_list(),
     dplyr::between(),
@@ -25,7 +24,6 @@ conflicts_fix <- function() {
     remotes::dev_package_deps(),
     dplyr::dim_desc(),
     scales::discard(),
-    wqindex::dummy(),
     readr::edition_get(),
     testthat::equals(),
     chk::err(),
@@ -69,7 +67,6 @@ conflicts_fix <- function() {
     readr::local_edition(),
     extras::logit(),
     lubridate::mday(),
-    lattice::melanoma(),
     lubridate::minute(),
     lubridate::month(),
     chk::msg(),
@@ -91,7 +88,6 @@ conflicts_fix <- function() {
     lubridate::second(),
     dplyr::select(),
     rlang::set_names(),
-    tidyr::smiths(),
     purrr::splice(),
     extras::step(),
     pillar::style_bold(),
@@ -110,4 +106,8 @@ conflicts_fix <- function() {
     lubridate::year(),
     .quiet = TRUE
   )
+  conflicted::conflict_prefer_matching("^aml$", "boot", quiet = TRUE)
+  conflicted::conflict_prefer_matching("^dummy$", "wqindex", quiet = TRUE)
+  conflicted::conflict_prefer_matching("^melanoma$", "lattice", quiet = TRUE)
+  conflicted::conflict_prefer_matching("^smiths$", "tidyr", quiet = TRUE)
 }
