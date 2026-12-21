@@ -106,4 +106,8 @@ conflicts_fix <- function() {
     lubridate::year(),
     .quiet = TRUE
   )
+  conflicted::conflict_prefer_matching("^aml$", "boot", quiet = TRUE)
+  conflicted::conflict_prefer_matching("^dummy$", "wqindex", quiet = TRUE)
+  conflicted::conflict_prefer_matching("^melanoma$", "lattice", quiet = TRUE)
+  conflicted::conflict_prefer_matching("^smiths$", "tidyr", quiet = TRUE)
 }
