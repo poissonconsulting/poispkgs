@@ -1,5 +1,16 @@
 <!-- NEWS.md is maintained by https://fledge.cynkra.com, contributors should not edit this file -->
 
+# poispkgs 0.2.3.9009
+
+## Bug fixes
+
+- Breaking change: Fix attaching with conflicted 1.3.0 and drop five unused packages (#60).
+
+## Breaking changes
+
+- Breaking change: Fix attaching with conflicted 1.3.0 and drop five unused packages (#60).
+
+
 # poispkgs 0.2.3.9008
 
 - Require newdata \>= 0.1.0 (#57).
